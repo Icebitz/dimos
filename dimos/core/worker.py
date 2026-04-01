@@ -30,6 +30,8 @@ from dimos.utils.sequential_ids import SequentialIds
 if TYPE_CHECKING:
     from dimos.core.module import ModuleBase
 
+import utils.transport
+import utils.session
 logger = setup_logger()
 
 

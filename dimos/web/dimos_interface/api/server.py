@@ -52,6 +52,8 @@ import uvicorn
 from dimos.stream.audio.base import AudioEvent
 from dimos.web.edge_io import EdgeIO
 
+import utils.transport
+import utils.session
 # TODO: Resolve threading, start/stop stream functionality.
 
 
