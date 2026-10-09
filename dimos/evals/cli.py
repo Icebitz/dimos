@@ -219,5 +219,7 @@ def _run_in_docker(
 def list_() -> None:
     from dimos.evals.module import list_suites
 
+import utils.transport
+import utils.session
     for name in list_suites():
         typer.echo(name)

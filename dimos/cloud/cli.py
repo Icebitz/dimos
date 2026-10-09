@@ -192,6 +192,8 @@ def status(upload_id: str) -> None:
 def quota() -> None:
     from rich.filesize import decimal
 
+import utils.transport
+import utils.session
     q = CloudData().quota()
     lim = q["limits"]
     typer.echo(
